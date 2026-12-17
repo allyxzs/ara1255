@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" font-family="sans-serif">
+<rect width="900" height="420" fill="#04120d"/>
+<text x="40" y="48" font-size="28" fill="#ffffff">ARA 1255 - category net (demo)</text>
+<text x="40" y="99" font-size="18" fill="#c7d2e0">revenue</text><rect x="230" y="80" width="520" height="26" rx="8" fill="#10d98a"/><text x="765" y="99" font-size="17" fill="#ffffff">+27600</text>
+<text x="40" y="143" font-size="18" fill="#c7d2e0">people</text><rect x="230" y="124" width="184" height="26" rx="8" fill="#f87171"/><text x="429" y="143" font-size="17" fill="#ffffff">-9800</text>
+<text x="40" y="187" font-size="18" fill="#c7d2e0">receivables</text><rect x="230" y="168" width="114" height="26" rx="8" fill="#10d98a"/><text x="359" y="187" font-size="17" fill="#ffffff">+6100</text>
+<text x="40" y="231" font-size="18" fill="#c7d2e0">suppliers</text><rect x="230" y="212" width="99" height="26" rx="8" fill="#f87171"/><text x="344" y="231" font-size="17" fill="#ffffff">-5300</text>
+<text x="40" y="275" font-size="18" fill="#c7d2e0">facilities</text><rect x="230" y="256" width="45" height="26" rx="8" fill="#f87171"/><text x="290" y="275" font-size="17" fill="#ffffff">-2400</text>
+<text x="40" y="319" font-size="18" fill="#c7d2e0">taxes</text><rect x="230" y="300" width="32" height="26" rx="8" fill="#f87171"/><text x="277" y="319" font-size="17" fill="#ffffff">-1750</text>
+</svg>
