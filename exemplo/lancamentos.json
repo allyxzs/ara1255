@@ -1,0 +1,53 @@
+{
+  "entries": [
+    {
+      "label": "Sales",
+      "category": "revenue",
+      "kind": "in",
+      "amount": 18400,
+      "status": "paid"
+    },
+    {
+      "label": "Service contracts",
+      "category": "revenue",
+      "kind": "in",
+      "amount": 9200,
+      "status": "paid"
+    },
+    {
+      "label": "Receivables due",
+      "category": "receivables",
+      "kind": "in",
+      "amount": 6100,
+      "status": "pending"
+    },
+    {
+      "label": "Payroll",
+      "category": "people",
+      "kind": "out",
+      "amount": 9800,
+      "status": "paid"
+    },
+    {
+      "label": "Rent",
+      "category": "facilities",
+      "kind": "out",
+      "amount": 2400,
+      "status": "paid"
+    },
+    {
+      "label": "Suppliers",
+      "category": "suppliers",
+      "kind": "out",
+      "amount": 5300,
+      "status": "pending"
+    },
+    {
+      "label": "Taxes",
+      "category": "taxes",
+      "kind": "out",
+      "amount": 1750,
+      "status": "paid"
+    }
+  ]
+}
